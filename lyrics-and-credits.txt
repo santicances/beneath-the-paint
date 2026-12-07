@@ -1,0 +1,60 @@
+Beneath the Paint
+
+[Verse 1]
+You rang to ask if I remember.
+I was halfway through a pear.
+The knife went quiet on the board.
+I could hear your kitchen chair.
+The short leg knocked against the tile,
+the way it did when we were twenty-two.
+I let you finish what you called to say.
+I heard that little knock come through.
+
+[Chorus]
+I kept the blue beneath the paint.
+The landlord gave me eggshell white.
+I rolled it on a Sunday morning.
+It took a second coat that night.
+And if you mean, do I remember,
+I can tell you where it shows:
+behind the hinge beside the window,
+a little blue when the door won't close.
+
+[Verse 2]
+I take my tea without the milk now.
+I like the bookcase by the stair.
+A woman down the street cuts my hair short.
+You'd turn twice to find me there.
+I sold the car that wouldn't start.
+I bought a coat that keeps the weather out.
+It's strange what fits inside a life
+we never got to talk about.
+
+[Chorus]
+I kept the blue beneath the paint.
+The landlord gave me eggshell white.
+I rolled it on a Sunday morning.
+It took a second coat that night.
+And if you mean, do I remember,
+I can tell you where it shows:
+behind the hinge beside the window,
+a little blue when the door won't close.
+
+[Bridge]
+You said my name the old way.
+I said yours the new.
+For once I didn't need the years back.
+I only wanted a minute with you.
+
+[Final chorus]
+I kept the blue beneath the paint.
+I left the keys the day I moved.
+Somebody else will oil the hinges.
+Somebody else will choose the blue.
+And if you mean, do I remember,
+yes, some evenings, yes, I do.
+I put the last slice on the windowsill.
+The room went quiet after you.
+
+Production notes
+Original English lyrics, melody, chord arrangement and recording created for Taskmarket TSK-C8Z422TY. The lead is a synthetic alto made with eSpeak NG (en-us+f3) and retuned to a written melody with Praat via Parselmouth. Bass, electric guitar timbres, organ, drums and room effects were synthesized with NumPy and SciPy. Stereo MP3 encoded with FFmpeg. No source recordings, samples, or voice clones used.
